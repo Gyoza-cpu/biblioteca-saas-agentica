@@ -1,0 +1,5 @@
+{"id": "Q01", "domanda": "Qual è il criterio di fatto dell'elemento 3.2.4.1 e quale asset è al rank 1?", "attesa": {"criterio": "Review con istruzioni diverse da chi ha scritto", "rank1": "L423"}, "comando": "context 3.2.4.1"}
+{"id": "Q02", "domanda": "Quanti elementi L4 si applicano a un SaaS B2B con funzioni AI?", "attesa": {"conteggio": 599}, "comando": "profile --app b2b,ai"}
+{"id": "Q03", "domanda": "Quali elementi della fase 5 vanno affidati a un commercialista perché nessun asset è credibile?", "attesa": {"l4": ["5.3.1.1", "5.3.1.3", "5.3.2.2", "5.3.3.2", "5.3.3.3", "5.3.5.2", "5.3.6.1", "5.3.6.2"]}, "comando": "gaps"}
+{"id": "Q04", "domanda": "Quale revisione è proposta per il server MCP di Stripe in biblioteca?", "attesa": {"asset": "L184", "motivo_contiene": "mcp.stripe.com"}, "comando": "revisions"}
+{"id": "Q05", "domanda": "Quali elementi dell'ambito 2.3 hanno irreversibilità alta?", "attesa": {"l4": ["2.3.1.1", "2.3.1.2", "2.3.1.3", "2.3.1.4", "2.3.2.1", "2.3.2.2", "2.3.3.1", "2.3.3.2", "2.3.3.3", "2.3.3.4", "2.3.4.3", "2.3.5.3"]}, "comando": "element 2.3"}
