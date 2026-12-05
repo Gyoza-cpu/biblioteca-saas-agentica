@@ -10,7 +10,7 @@ Comandi:
   asset <ID|testo>              scheda di un asset e L4 collegati
   search <testo> [--in wbs|library|all]
   profile --app b2b,ai [--max N] piano filtrato per applicabilità, ordinato per irreversibilità
-  gaps                          L4 senza asset credibile (serve un professionista o una skill da creare)
+  gaps [--rank1]                L4 con un GAP a qualsiasi rank (tra parentesi il rank); --rank1 solo dove il GAP è la prima scelta
   revisions [--stato S]         revisioni proposte e non ancora applicate
   audit <trace.jsonl>           confronta i passi di un processo con i pick di rango 1
 Applicabilità: sempre b2b b2c ai regolato enterprise post_pmf team multi_paese ugc ("sempre" è sempre inclusa).
@@ -189,8 +189,9 @@ def cmd_profile(L, a):
 
 
 def cmd_gaps(L, a):
+    only1 = "rank1" in a.flags
     for i in sorted(L.P, key=key):
-        g = [p for p in L.P[i] if p["asset"] == "GAP"]
+        g = [p for p in L.P[i] if p["asset"] == "GAP" and (not only1 or p["rank"] == 1)]
         if g:
             print(f"{i} {L.W[i]['elemento']} (rank {g[0]['rank']}): {g[0]['perche']}")
 
@@ -227,7 +228,8 @@ def cmd_audit(L, a):
 class Args:
     def __init__(self, argv):
         self.json = "--json" in argv
-        argv = [x for x in argv if x != "--json"]
+        self.flags = {x[2:] for x in argv if x in ("--rank1",)}
+        argv = [x for x in argv if x not in ("--json", "--rank1")]
         self.opt, self.args, i = {}, [], 0
         while i < len(argv):
             if argv[i].startswith("--") and i + 1 < len(argv):
@@ -241,6 +243,6 @@ CMDS = {"stats": cmd_stats, "validate": cmd_validate, "element": cmd_element, "c
         "revisions": cmd_revisions, "audit": cmd_audit}
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in CMDS:
+    if len(sys.argv) < 2 or sys.argv[1] not in CMDS or "-h" in sys.argv or "--help" in sys.argv:
         print(__doc__); sys.exit(2)
     CMDS[sys.argv[1]](Lib(), Args(sys.argv[2:]))

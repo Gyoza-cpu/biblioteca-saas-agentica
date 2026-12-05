@@ -17,10 +17,10 @@ python3 scripts/wbs.py profile --app b2b,ai     # piano filtrato, gli irreversib
 python3 scripts/wbs.py element 2.3              # elenco sotto un prefisso
 python3 scripts/wbs.py asset L089               # scheda di un asset
 python3 scripts/wbs.py search "rls"             # ricerca testuale
-python3 scripts/wbs.py gaps                     # elementi che richiedono un professionista
+python3 scripts/wbs.py gaps [--rank1]           # GAP a qualsiasi rank, o solo al rank 1
 python3 scripts/wbs.py audit audit/process_trace.jsonl   # processo confrontato con i pick
 ```
-Aggiungi `--json` per un output leggibile da una macchina.
+Aggiungi `--json` per un output leggibile da una macchina; `-h` mostra l'aiuto.
 
 ## Struttura
 - `data/`: fonte di verità in JSONL. Lo schema è in `data/SCHEMA.md`. Lo Sheet "WBS SaaS vibe-coded fino a L4" è solo una vista.
