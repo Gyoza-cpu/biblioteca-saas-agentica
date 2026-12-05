@@ -1,0 +1,20 @@
+{"id": "Q01", "risposta": "Criterio: Review con istruzioni diverse da chi ha scritto. Rank 1: L423."}
+{"id": "Q02", "risposta": "Criterio: CMP conforme. Rank 1: L123 (iubenda)."}
+{"id": "Q03", "risposta": "Criterio: Merge bloccato se un controllo fallisce. Rank 1: L110 (GitHub rulesets e required status checks)."}
+{"id": "Q04", "risposta": "Criterio: Provider e metodi di login scelti. Rank 1: L094 (Better Auth)."}
+{"id": "Q05", "risposta": "599 elementi L4 (profilo b2b + ai, incluso 'sempre')."}
+{"id": "Q06", "risposta": "521 elementi L4 (profilo b2c, incluso 'sempre')."}
+{"id": "Q07", "risposta": "578 elementi L4 (profilo b2b + regolato + enterprise, incluso 'sempre')."}
+{"id": "Q08", "risposta": "2.3.1.1, 2.3.1.2, 2.3.1.3, 2.3.1.4, 2.3.2.1, 2.3.2.2, 2.3.3.1, 2.3.3.2, 2.3.3.3, 2.3.3.4, 2.3.4.3, 2.3.5.3 (12 elementi)."}
+{"id": "Q09", "risposta": "L184 (Server MCP Stripe): radar Trial, collegato a 3 elementi L4."}
+{"id": "Q10", "risposta": "L154 (GitHub Spec Kit): radar Assess, collegato a 8 elementi L4."}
+{"id": "Q11", "risposta": "L401 (OpenAI Codex CLI e cloud): radar Adopt, collegato a 1 elemento L4 (3.1.1.3)."}
+{"id": "Q12", "risposta": "Elementi 5.3 con GAP affidati al commercialista: 5.3.1.1 (rank 1), 5.3.1.3 (rank 2), 5.3.2.2 (rank 3), 5.3.3.2 (rank 3), 5.3.3.3 (rank 1), 5.3.5.2 (rank 1), 5.3.6.1 (rank 1), 5.3.6.2 (rank 3)."}
+{"id": "Q13", "risposta": "Fase 0 con GAP: 0.1.2.4, 0.2.4.1, 0.3.1.1, 0.3.1.2, 0.3.2.1, 0.3.2.2, 0.3.2.3, 0.3.2.4, 0.3.3.1, 0.3.3.2, 0.3.4.1, 0.3.4.2, 0.3.4.3."}
+{"id": "Q14", "risposta": "Revisione [Proposta]: aggiornare l'accesso, perché @stripe/mcp e agent-toolkit sono deprecati; endpoint indicato: il server ospitato https://mcp.stripe.com."}
+{"id": "Q15", "risposta": "L401 (OpenAI Codex CLI e cloud) va fuso in L086 (duplica L086; spostare i collegamenti di L401 su L086); stato Da confermare."}
+{"id": "Q16", "risposta": "L094."}
+{"id": "Q17", "risposta": "600 asset; 20 elementi L4 con GAP al rank 1."}
+{"id": "Q18", "risposta": "5 asset in Hold."}
+{"id": "Q19", "risposta": "42 confronti (41 divergenti, 1 allineato_rank1)."}
+{"id": "Q20", "risposta": "Rank 1: L034; rank 2: L112; rank 3: L523."}
