@@ -1,0 +1,26 @@
+[
+ {
+  "query": "Facciamo una retrospettiva su come abbiamo condotto la ricerca degli asset: cosa potevamo fare meglio?",
+  "should_trigger": true
+ },
+ {
+  "query": "Confronta il processo che abbiamo seguito con quello che la biblioteca stessa raccomanda",
+  "should_trigger": true
+ },
+ {
+  "query": "Analizza se la biblioteca ha doppioni, pick fuori contesto o evidenze deboli",
+  "should_trigger": true
+ },
+ {
+  "query": "Esegui la voce B03 del backlog",
+  "should_trigger": false
+ },
+ {
+  "query": "Quale skill uso per la code review del mio SaaS?",
+  "should_trigger": false
+ },
+ {
+  "query": "Importa la biblioteca nel mio workspace Dart",
+  "should_trigger": false
+ }
+]

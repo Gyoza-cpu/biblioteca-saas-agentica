@@ -1,0 +1,26 @@
+[
+ {
+  "query": "Carica gli elementi applicabili del mio progetto come task in Dart",
+  "should_trigger": true
+ },
+ {
+  "query": "Voglio che il mio agente abbia la biblioteca nella sua memoria a lungo termine",
+  "should_trigger": true
+ },
+ {
+  "query": "Come sincronizzo gli aggiornamenti della biblioteca nel mio vector store senza doppioni?",
+  "should_trigger": true
+ },
+ {
+  "query": "Quanti asset ci sono in Hold?",
+  "should_trigger": false
+ },
+ {
+  "query": "Pubblica il repo su GitHub",
+  "should_trigger": false
+ },
+ {
+  "query": "Rivedi la qualità delle evidenze della fase 5",
+  "should_trigger": false
+ }
+]

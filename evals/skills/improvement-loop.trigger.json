@@ -1,0 +1,26 @@
+[
+ {
+  "query": "Procedi con il prossimo intervento del backlog",
+  "should_trigger": true
+ },
+ {
+  "query": "Chiudi la B02: completa le eval e misura il KR1",
+  "should_trigger": true
+ },
+ {
+  "query": "Lavora su B04, il nuovo ambito per gestire la biblioteca",
+  "should_trigger": true
+ },
+ {
+  "query": "Che cosa dovremmo migliorare nel processo? Fammi l'analisi",
+  "should_trigger": false
+ },
+ {
+  "query": "Implementa il checkout Stripe nel mio SaaS",
+  "should_trigger": false
+ },
+ {
+  "query": "Dammi il criterio di fatto di 3.2.4.1",
+  "should_trigger": false
+ }
+]

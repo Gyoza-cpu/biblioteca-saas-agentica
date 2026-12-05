@@ -1,6 +1,6 @@
 ---
 name: improvement-loop
-description: Use to execute exactly one item from audit/backlog.jsonl. It specifies the item with a binary done criterion, researches only if needed and within budget, implements it, verifies it independently, records evidence, updates the library data and closes the item before any other starts.
+description: Use this skill whenever the user asks to implement, do, close or work on the next improvement, a backlog item (B01, B02...) or 'il prossimo intervento' for this library. It takes exactly one item from audit/backlog.jsonl (WIP 1), specifies a binary done criterion, researches only within budget, implements, gets an independent PASS/FAIL review, records evidence in usage.jsonl and CHANGELOG.md and stops. Do not use it for audits or for building a SaaS product itself.
 ---
 
 # Improvement loop (WIP 1)

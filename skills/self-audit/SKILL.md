@@ -1,6 +1,6 @@
 ---
 name: self-audit
-description: Use to audit how a piece of work was done, or how this library was built, against the library itself. It maps each process step to WBS elements, compares what was done with the ranked assets through a strategic lens (goals, decisions, sequence, budget) and a technical lens (tools, workflows, quality), and produces a prioritized improvement backlog with one proposed next item.
+description: Use this skill whenever the user asks to review, audit, retro or critique how a piece of work, a project phase or this library itself was done, or asks whether there was a smarter strategy, tool, framework, workflow or theory than what was used ('autoanalisi', 'cosa potevamo fare meglio', 'confronta con quello che abbiamo fatto', 'retrospettiva'). It maps process steps to WBS elements, compares them with the ranked assets through strategic, technical and theoretical lenses, audits the library's own data quality and writes a prioritized backlog with exactly one proposed next item. Do not use it to execute improvements.
 ---
 
 # Self-audit

@@ -1,0 +1,26 @@
+[
+ {
+  "query": "Sto partendo con un SaaS B2B con funzioni AI per studi legali: da quali decisioni irreversibili parto?",
+  "should_trigger": true
+ },
+ {
+  "query": "Quale libreria mi conviene per i test end-to-end del frontend del mio SaaS?",
+  "should_trigger": true
+ },
+ {
+  "query": "Cosa vuol dire 'fatto' per l'elemento sulla data residency e che strumento uso?",
+  "should_trigger": true
+ },
+ {
+  "query": "Scrivimi una funzione TypeScript che formatta una data in italiano",
+  "should_trigger": false
+ },
+ {
+  "query": "Riassumimi le novità del Radar Thoughtworks Vol. 35",
+  "should_trigger": false
+ },
+ {
+  "query": "Fammi un'autoanalisi di come abbiamo costruito la biblioteca",
+  "should_trigger": false
+ }
+]

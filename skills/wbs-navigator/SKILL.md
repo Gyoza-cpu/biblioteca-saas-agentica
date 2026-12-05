@@ -1,6 +1,6 @@
 ---
 name: wbs-navigator
-description: Use when planning or executing a step of a SaaS project with the WBS library. It finds which L4 elements apply, retrieves the context packet for an element (completion criterion, ranked assets, install commands) and picks tools without loading the whole dataset into context.
+description: Use this skill whenever work touches planning, scoping or executing any step of a SaaS built with AI agents: which WBS elements apply to a project, what 'done' means for an element, which tool, skill, MCP, library, standard or framework to use for a step, or what to do first because it is irreversible. Trigger also on Italian phrasing such as 'cosa serve per', 'quale strumento per', 'piano del progetto', 'da dove parto', 'criterio di fatto', even if the user never says WBS or biblioteca. It queries the library through scripts/wbs.py instead of loading the dataset.
 ---
 
 # WBS navigator
@@ -11,7 +11,7 @@ description: Use when planning or executing a step of a SaaS project with the WB
 - Per scegliere uno strumento, una skill o uno standard per un passo preciso.
 
 ## Procedura
-1. **Profilo.** Ricava l'applicabilità dal brief: b2b, b2c, ai, regolato, enterprise, post_pmf, team, multi_paese, ugc. Esegui `python3 scripts/wbs.py profile --app <lista> --json`. L'ordine è irreversibili prima, poi per ID.
+1. **Profilo.** Ricava l'applicabilità dal brief: b2b, b2c, ai, regolato, enterprise, post_pmf, team, multi_paese, ugc. Esegui `python3 scripts/wbs.py profile --app <lista> --json` dalla radice della biblioteca (se installata come plugin, la radice è la cartella del plugin). L'ordine è irreversibili prima, poi per ID.
 2. **Elemento.** Per l'L4 corrente esegui `python3 scripts/wbs.py context <ID>`. Il criterio di fatto è la definizione di completato: non riformularlo.
 3. **Scelta.** Usa il rank 1, salvo una ragione esplicita.
    - Rank 2 o 3 sono ammessi se il contesto del progetto lo richiede (stack diverso, costo, licenza): scrivi il motivo.
