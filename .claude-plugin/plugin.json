@@ -1,0 +1,8 @@
+{
+  "name": "biblioteca-saas-agentica",
+  "version": "0.2.0",
+  "description": "WBS e biblioteca di asset per costruire SaaS con agenti AI (Italia/UE): skill di navigazione, autoanalisi, miglioramento e import; subagenti custode e revisore indipendente.",
+  "author": {"name": "Matteo Carniel"},
+  "repository": "https://github.com/Gyoza-cpu/biblioteca-saas-agentica",
+  "keywords": ["wbs", "saas", "agent-skills", "self-audit"]
+}
