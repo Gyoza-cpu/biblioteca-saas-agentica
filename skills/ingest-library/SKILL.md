@@ -1,6 +1,6 @@
 ---
 name: ingest-library
-description: Use this skill whenever another agent system, memory, knowledge base, vector store or task tracker (Dart, Linear, ClickUp, Monday, Notion) must import, sync or absorb this library instead of querying it live ('importa la biblioteca', 'caricala nel tracker', 'sincronizza', 'mettila nella memoria dell'agente'). It defines what to load always versus on demand, stable ID mapping, upsert and deprecation rules, and a post-import check against evals/questions.jsonl.
+description: Use this skill whenever another agent system, memory, knowledge base, vector store or task tracker (Dart, Linear, ClickUp, Monday, Notion) must import, sync or absorb this library instead of querying it live ('importa la biblioteca', 'caricala nel tracker', 'sincronizza', 'mettila nella memoria dell'agente'). It defines what to load always versus on demand, stable ID mapping, upsert and deprecation rules, and a post-import check against evals/questions.jsonl. Do not use it to answer a single question about the library (use wbs-navigator) or to publish the repository.
 ---
 
 # Ingest library

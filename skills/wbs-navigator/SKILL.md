@@ -1,6 +1,6 @@
 ---
 name: wbs-navigator
-description: Use this skill whenever work touches planning, scoping or executing any step of a SaaS built with AI agents: which WBS elements apply to a project, what 'done' means for an element, which tool, skill, MCP, library, standard or framework to use for a step, or what to do first because it is irreversible. Trigger also on Italian phrasing such as 'cosa serve per', 'quale strumento per', 'piano del progetto', 'da dove parto', 'criterio di fatto', even if the user never says WBS or biblioteca. It queries the library through scripts/wbs.py instead of loading the dataset.
+description: Use this skill whenever work touches planning, scoping or executing any step of a SaaS built with AI agents: which WBS elements apply to a project, what 'done' means for an element, which tool, skill, MCP, library, standard or framework to use for a step, or what to do first because it is irreversible. Trigger also on Italian phrasing such as 'cosa serve per', 'quale strumento per', 'piano del progetto', 'da dove parto', 'criterio di fatto', even if the user never says WBS or biblioteca. It queries the library through scripts/wbs.py instead of loading the dataset. Do not use it to audit past work (use self-audit), to execute backlog items (use improvement-loop) or for generic coding questions unrelated to the library.
 ---
 
 # WBS navigator
